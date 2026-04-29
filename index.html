@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dmitry Volodchenkov — Hands-on CTO + CPO · Python · Crypto-fiat · AI-Native</title>
+<meta name="description" content="Hands-on CTO + CPO. Shipped a regulated cross-border crypto-fiat neobank in 5 months. 18 years in Python / Django. Founder of Qantor.">
+<style>
+  :root {
+    --fg: #1a1a1a;
+    --fg-soft: #555;
+    --fg-muted: #888;
+    --rule: #e6e6e6;
+    --accent: #111;
+    --bg: #fafafa;
+    --card-bg: #fff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Helvetica Neue", "Segoe UI", "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--fg); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #000; text-decoration-thickness: 2px; }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 80px 24px;
+  }
+  header h1 {
+    font-family: Georgia, "Liberation Serif", "DejaVu Serif", serif;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0 0 8px 0;
+    color: var(--accent);
+  }
+  header .tagline {
+    font-size: 17px;
+    color: var(--fg-soft);
+    margin: 0 0 24px 0;
+    font-weight: 500;
+  }
+  header .intro {
+    font-size: 18px;
+    line-height: 1.55;
+    margin: 0 0 28px 0;
+    color: var(--fg);
+  }
+  header .contacts {
+    font-size: 14.5px;
+    color: var(--fg-soft);
+    margin-bottom: 8px;
+  }
+  header .contacts a { color: var(--fg-soft); }
+  header .contacts span.sep { color: var(--fg-muted); margin: 0 8px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: var(--fg);
+    border-bottom: 1.5px solid var(--accent);
+    padding-bottom: 4px;
+    margin: 48px 0 20px 0;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .card h3 {
+    font-size: 17px;
+    margin: 0 0 4px 0;
+    color: var(--accent);
+  }
+  .card .meta {
+    font-size: 13px;
+    color: var(--fg-muted);
+    font-style: italic;
+    margin: 0 0 10px 0;
+  }
+  .card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--fg);
+  }
+  .card .stack {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--fg-muted);
+  }
+  .looking {
+    font-size: 16px;
+    line-height: 1.55;
+    background: var(--card-bg);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    margin-bottom: 14px;
+  }
+  .cv-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .cv-link {
+    display: inline-block;
+    padding: 12px 18px;
+    border: 1.5px solid var(--accent);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 14.5px;
+    transition: background 0.12s, color 0.12s;
+  }
+  .cv-link:hover {
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+  }
+  .cv-link .sub {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--fg-muted);
+    margin-top: 2px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .cv-link:hover .sub { color: #ddd; }
+  footer {
+    margin-top: 56px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+    font-size: 13.5px;
+    color: var(--fg-muted);
+    line-height: 1.5;
+  }
+  footer p { margin: 0 0 6px 0; }
+  @media (max-width: 540px) {
+    main { padding: 32px 18px 56px 18px; }
+    header h1 { font-size: 34px; }
+    header .tagline { font-size: 15px; }
+    header .intro { font-size: 16px; }
+    header .contacts span.sep { display: block; height: 4px; visibility: hidden; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+
+<header>
+  <h1>Dmitry Volodchenkov</h1>
+  <div class="tagline">Hands-on CTO + CPO &middot; Python / Django &middot; Crypto-fiat &middot; AI-Native</div>
+
+  <p class="intro">
+    Engineering and product leader who recently shipped a regulated cross-border crypto-fiat neobank in 5 months as embedded CTO + CPO. 18+ years in Python / Django. Founder of Qantor &mdash; engineering + product as a service for fintech and AI-native ventures, with two own SaaS products in production (QSale, AIST Travel).
+  </p>
+
+  <div class="contacts">
+    Dubai, UAE &mdash; open to US, EU, Costa Rica, remote
+    <span class="sep">·</span>
+    <a href="mailto:volodchenkov@gmail.com">volodchenkov@gmail.com</a>
+    <span class="sep">·</span>
+    <a href="https://linkedin.com/in/volodchenkov">LinkedIn</a>
+    <span class="sep">·</span>
+    <a href="https://github.com/volodchenkov">GitHub</a>
+    <span class="sep">·</span>
+    <a href="https://qsale.io">qsale.io</a>
+  </div>
+</header>
+
+<h2>Recent work</h2>
+
+<div class="card">
+  <h3>Keytom &mdash; Cross-border crypto-fiat neobank</h3>
+  <div class="meta">Embedded CTO + CPO &middot; client engagement &middot; 5 months &middot; live since Sep 2025</div>
+  <p>
+    Co-led a 5-month engagement to ship a regulated cross-border crypto-fiat neobank for a fintech client. Two-jurisdiction compliance: Canadian MSB (FINTRAC) + Czech VASP/CASP. Owned the data layer and ledger architecture, wrote six partner integrations from scratch (Sumsub, REAP+Visa, ClearJunction, Fortress Trust, KuCoin, OKX), built the public API for both customer and staff surfaces, and designed B2B + B2C user journeys end-to-end.
+  </p>
+  <div class="stack">Django 5.1 &middot; Python 3.12 &middot; PostgreSQL &middot; Redis &middot; GCP &middot; Fireblocks &middot; ~$1.5&ndash;2k/mo with hot standby</div>
+</div>
+
+<div class="card">
+  <h3>QSale &mdash; Multi-tenant retail SaaS</h3>
+  <div class="meta">Lead Engineer &middot; Qantor own product &middot; 2019 &mdash; present</div>
+  <p>
+    Six-service Django architecture with importlinter boundaries, enabling independent scaling and isolated load profiles (storefront / admin / POS / webhooks). Powers production e-commerce sites including iskorka.com (jewelry retail) and the AIST Travel vertical.
+  </p>
+  <div class="stack">Django 4.2 &middot; PostgreSQL 16 &middot; ClickHouse &middot; Vue 3 / Nuxt 3 &middot; Kubernetes</div>
+</div>
+
+<div class="card">
+  <h3>AIST Travel &mdash; AI-native travel platform</h3>
+  <div class="meta">Tech Lead &middot; Qantor own product &middot; 2024 &mdash; present</div>
+  <p>
+    MVP validating multi-vendor supply: 60+ tour operators, 30k+ hotels, tens of thousands of tour packages live. Building self-guided AI tour generation: multi-leg, risk-aware, budget-constrained itineraries. Differentiated vs Mindtrip / Layla / Wonderplan (single-destination) by handling climate / safety / budget tradeoffs across multiple destinations in one trip plan.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Multi-agent SDLC pipeline &mdash; production dev workflow</h3>
+  <div class="meta">Built and operated &middot; 2024 &mdash; present</div>
+  <p>
+    Production pipeline on Claude Code + Plane (open-source PM) + MCP servers + custom task orchestrator. Role-based agent specialization (Systems Analyst, Business Analyst, Architect, Developer, QA), GitOps + IaC discipline, full code review of agent output. No agent-driven production operations &mdash; deploys, migrations, prod commands stay human-controlled. Open-sourcing the orchestrator Q2 2026.
+  </p>
+</div>
+
+<h2>What I&#39;m looking for</h2>
+
+<div class="looking">
+  Open to <strong>Founding CTO / CPO partnerships</strong> at pre-seed and seed-stage startups in fintech, AI-native platforms, or travel-tech. Also open to <strong>Founding / Staff Engineer roles</strong> at funded seed-to-Series-A startups where the position has real ownership scope. Based in Dubai, ready to relocate within 6&ndash;12 months for the right opportunity.
+</div>
+
+<h2>CV download</h2>
+
+<div class="cv-links">
+  <a class="cv-link" href="CV_Volodchenkov_FoundingCTO.pdf">
+    Download CV &mdash; CTO / Co-founder version
+    <span class="sub">PDF, A4, 1 page</span>
+  </a>
+  <a class="cv-link" href="CV_Volodchenkov_FoundingEng.pdf">
+    Download CV &mdash; Engineering version
+    <span class="sub">PDF, A4, 1 page</span>
+  </a>
+</div>
+
+<footer>
+  <p>
+    18+ years in Python / Django, 10+ years leading commercial e-commerce P&amp;Ls before returning to hands-on technical leadership. Education: Specialist (MSc-equivalent) in Computational Mathematics and Cybernetics, Lomonosov Moscow State University (CMC).
+  </p>
+  <p>
+    Public code footprint expanding Q2 2026: open-sourcing the multi-agent SDLC orchestrator. Current production code under client NDA.
+  </p>
+</footer>
+
+</main>
+
+</body>
+</html>
